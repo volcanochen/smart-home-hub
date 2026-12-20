@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">智控中心</string>
+    <string name="default_hub_url">http://192.168.50.2:8123</string>
+    <string name="settings_title">连接 Home Assistant</string>
+    <string name="settings_msg">输入 HA 地址与长期访问令牌</string>
+    <string name="save">保存并加载</string>
+    <string name="cancel">取消</string>
+    <string name="settings">设置</string>
+    <string name="reload">刷新</string>
+    <string name="load_error">无法连接中控服务，请检查地址与网络。</string>
+</resources>
