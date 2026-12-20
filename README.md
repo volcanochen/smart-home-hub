@@ -2,6 +2,15 @@
 
 Android 智能家居控制面板（`com.volcano.smarthub`）。WebView 壳 + 内置网页 UI，直连 Home Assistant。
 
+<p align="center">
+  <img src="docs/overview.png" width="23%" alt="首页概览：设备统计 / 房间概览 / 实时功率">
+  <img src="docs/devices.png" width="23%" alt="全部设备：按房间分组控制">
+  <img src="docs/environ.png" width="23%" alt="环境感知：温湿度 / 光照 / 电量 / 能耗">
+  <img src="docs/scenes.png" width="23%" alt="智能场景：回家 / 离家 / 睡眠 / 观影">
+</p>
+
+> 界面为实时数据截图：53 个可控设备、6 个房间、实时功率与能耗统计。
+
 ## 特性
 
 - **零令牌配置**：HA 访问令牌不写在 App 里，由内网 agent 统一保管并动态发放
